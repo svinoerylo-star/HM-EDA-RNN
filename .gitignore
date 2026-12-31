@@ -6,3 +6,5 @@ data/
 *.pth
 __pycache__/
 *.pyc
+pitomnik.py
+03-ml-trainings-tabs.ipynb
